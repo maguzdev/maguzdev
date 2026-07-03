@@ -1,88 +1,198 @@
-# 👋 ¡Hola! Soy **Manuel Guzmán (maguzdev)**
-
-### 🚀 Entusiasta del desarrollo web | Itagüí - Colombia
-
----
-
-<!-- Banner: reemplaza la URL si prefieres otro estilo -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=MAGUZDEV&fontSize=70&animation=fadeIn&fontAlignY=38" />
+    <img
+        src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=250&section=header&text=MAGUZDEV&fontSize=70&animation=fadeIn&fontAlignY=38"
+        alt="Banner de MAGUZDEV"
+        width="100%"
+    />
+</p>
+
+<h1 align="center">Hola, soy Manuel Guzmán 👋</h1>
+
+<p align="center">
+    <strong>Desarrollador Full Stack JavaScript</strong><br />
+    Construyendo aplicaciones web, productos SaaS y soluciones digitales para procesos reales.
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?size=32&color=41b883&center=true&vCenter=true&width=1000&lines=Hola!+Soy+MAGUZDEV;Fullstack+Developer+en+proceso;Bienvenido+a+mi+GitHub!+" />
+    <a href="https://github.com/maguzdev">
+        <img src="https://img.shields.io/badge/GitHub-maguzdev-181717?style=for-the-badge&logo=github" alt="GitHub" />
+    </a>
+    <a href="https://www.linkedin.com/in/manuel-guzmán-b4948169/">
+        <img src="https://img.shields.io/badge/LinkedIn-Manuel_Guzmán-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+    </a>
+    <a href="mailto:maguzdev@gmail.com">
+        <img src="https://img.shields.io/badge/Email-Contacto-EA4335?style=for-the-badge&logo=gmail" alt="Correo electrónico" />
+    </a>
 </p>
 
+---
 
+## Sobre mí
 
+Soy desarrollador de software ubicado en **Itagüí, Colombia**, enfocado en crear aplicaciones web modernas, mantenibles y orientadas a resolver necesidades reales.
 
-> ✨ *Bienvenido a mi espacio en GitHub: donde aprendo, creo y experimento en mi camino hacia ser desarrollador web fullstack.*
+Actualmente trabajo principalmente con el ecosistema de **JavaScript y TypeScript**, desarrollando aplicaciones full stack con **Vue, Nuxt, Node.js y PostgreSQL**.
+
+Me interesa especialmente la construcción de:
+
+* Productos SaaS.
+* Sistemas administrativos.
+* Aplicaciones empresariales.
+* Automatización de procesos.
+* Gestión de información y documentos.
+* Experiencias de usuario simples y funcionales.
+
+También exploro la integración de inteligencia artificial dentro de aplicaciones, no solo como apoyo para desarrollar software, sino como una herramienta que ayude a los usuarios a ejecutar y optimizar sus procesos.
 
 ---
 
-## 🧠 Sobre mí
+## Stack tecnológico
 
-Soy un entusiasta del desarrollo que está en proceso de dominar el mundo del **desarrollo web fullstack**.
-Actualmente desde **Itagüí - Colombia**, construyendo bases sólidas y explorando nuevas tecnologías cada día.
+<h3 align="center">Frontend</h3>
 
----
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,vue,nuxt,tailwind" alt="Tecnologías frontend" />
+</p>
 
-## 🔧 Tecnologías que manejo
+<h3 align="center">Backend y bases de datos</h3>
 
-* **Frontend:** HTML, CSS, JavaScript
-* **Bases de datos:** MySQL
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=nodejs,express,postgres,mysql,sqlite" alt="Tecnologías backend y bases de datos" />
+</p>
 
----
+<h3 align="center">Herramientas y despliegue</h3>
 
-## 📚 Tecnologías que estoy aprendiendo
+<p align="center">
+    <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,npm,vercel,cloudflare" alt="Herramientas de desarrollo" />
+</p>
 
-* **Vue.js**
-* **TypeScript**
-* **Node.js**
-* **Express.js**
+### Tecnologías con las que trabajo
 
----
-
-## 🧩 Proyectos
-
-Aún no tengo proyectos publicados…
-pero *estoy en modo aprendizaje* y pronto vendrán cosas muy interesantes 🔥
-
----
-
-## 🎯 Mi enfoque
-
-Me mueve crear **aplicaciones web prácticas, fáciles de usar y accesibles** para pequeñas y medianas empresas, y también para personas naturales que buscan soluciones digitales reales.
+```text
+Frontend       Vue 3 · Nuxt 4 · Nuxt UI · TypeScript · Tailwind CSS
+Backend        Node.js · API REST · H3 · Express
+Datos          PostgreSQL · MySQL · SQLite · Drizzle ORM
+Servicios      Neon · Cloudflare R2 · Netlify · Vercel
+Herramientas   Git · GitHub · GitHub Actions · NVM · Cursor · VS Code
+```
 
 ---
 
-## 💬 Mensaje personal
+## Proyectos destacados
 
-> 💡 *Creo que todos podemos construir algo increíble si aprendemos un poco cada día. Aquí estoy, paso a paso, escribiendo código que me acerque a mis metas.*
+### 🗄️ QueryVault
+
+Aplicación web para **guardar, documentar y consultar queries SQL**, estructuras de tablas y contexto técnico organizado por workspaces.
+
+QueryVault funciona como una bóveda de conocimiento para desarrolladores y equipos que necesitan centralizar consultas, documentación y relaciones entre objetos de base de datos sin ejecutar directamente el código SQL.
+
+**Características principales:**
+
+* Organización por clientes o proyectos.
+* Gestión y documentación de consultas SQL.
+* Registro de tablas y contexto técnico.
+* Relaciones entre consultas y objetos de base de datos.
+* Búsqueda global.
+* Historial y versionado.
+* Autenticación de usuarios.
+
+**Tecnologías:** Nuxt 4 · Vue 3 · TypeScript · Nuxt UI · PostgreSQL · Neon · Drizzle ORM · Nuxt Auth Utils
+
+> 🔒 Repositorio privado — próximamente disponible públicamente.
 
 ---
 
-## 📊 GitHub Stats
+### 🔖 LinkVault
 
-<div align="center">
+Aplicación web para **guardar, organizar y encontrar recursos y marcadores web** desde una biblioteca personal centralizada.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=maguzdev\&show_icons=true\&theme=radical)
+Permite clasificar los enlaces mediante categorías y etiquetas, marcar favoritos, archivar recursos y consultar métricas desde un dashboard.
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maguzdev\&layout=compact\&theme=radical)
+**Características principales:**
 
-</div>
+* Gestión completa de marcadores.
+* Categorías y etiquetas personalizadas.
+* Favoritos y archivado.
+* Búsqueda y filtros.
+* Dashboard con métricas y actividad reciente.
+* Diseño responsive.
+* Tema claro y oscuro.
+
+**Tecnologías:** Nuxt 4 · Vue 3 · TypeScript · Nuxt UI · Tailwind CSS · PostgreSQL · Neon · Drizzle ORM · Zod
+
+> 🔒 Repositorio privado — próximamente disponible públicamente.
 
 ---
 
-## 📬 Conecta conmigo
+### ⏱️ PulseTime
 
-* 📧 Email: **[maguzdev@gmail.com](mailto:maguzdev@gmail.com)**
-* 🔗 LinkedIn: **[https://www.linkedin.com/in/manuel-guzmán-b4948169/](https://www.linkedin.com/in/manuel-guzmán-b4948169/)**
+Aplicación de productividad basada en la técnica Pomodoro para organizar tareas, asignar prioridades y planificar sesiones de concentración.
+
+El proyecto está orientado a practicar arquitectura de componentes, reactividad y comunicación entre componentes con Vue 3.
+
+**Características actuales:**
+
+* Creación y visualización de tareas.
+* Clasificación por prioridad.
+* Estimación de pomodoros.
+* Componentes reutilizables.
+* Formularios reactivos.
+* Interfaz responsive.
+
+**Tecnologías:** Vue 3 · Composition API · JavaScript · Vite · Tailwind CSS
+
+[Ver repositorio](https://github.com/maguzdev/PulseTime)
 
 ---
 
-## 🧪 ¿Qué sigue?
+## En qué estoy trabajando
 
-Seguir creciendo, seguir aprendiendo… y compartir mis avances aquí mismo 😄
+Actualmente estoy desarrollando y fortaleciendo proyectos propios como **QueryVault** y **LinkVault**, mientras continúo profundizando en:
 
-¡Gracias por pasar por mi perfil! 🚀
+* Arquitectura de aplicaciones con Nuxt.
+* Desarrollo de productos SaaS.
+* Modelado de bases de datos con PostgreSQL.
+* Autenticación, roles y permisos.
+* Experiencias de usuario con Nuxt UI.
+* Automatización e integración de inteligencia artificial.
+* Buenas prácticas de Git, GitHub y CI/CD.
+
+Mi objetivo es construir productos que sean técnicamente sólidos, fáciles de usar y capaces de aportar valor real a empresas, equipos y usuarios.
+
+
+---
+
+## Actividad y enfoque actual
+
+Actualmente concentro mi trabajo en proyectos desarrollados con:
+
+- Nuxt 4 y Vue 3.
+- TypeScript y Node.js.
+- PostgreSQL y Drizzle ORM.
+- Arquitectura de productos SaaS.
+- Automatización e integración de inteligencia artificial.
+
+---
+
+## Contacto
+
+<p align="center">
+    Puedes encontrarme en
+    <a href="https://www.linkedin.com/in/manuel-guzmán-b4948169/">LinkedIn</a>,
+    revisar mis proyectos en
+    <a href="https://github.com/maguzdev">GitHub</a>
+    o escribirme a
+    <a href="mailto:maguzdev@gmail.com">maguzdev@gmail.com</a>.
+</p>
+
+<p align="center">
+    <strong>Aprendiendo, construyendo y convirtiendo ideas en soluciones.</strong>
+</p>
+
+<p align="center">
+    <img
+        src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer"
+        alt="Pie de página"
+        width="100%"
+    />
+</p>
